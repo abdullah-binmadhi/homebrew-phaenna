@@ -1,7 +1,7 @@
 class Phaenna < Formula
   desc "High-definition terminal YouTube & YouTube Music client with mpv playback"
   homepage "https://github.com/abdullah-binmadhi/Phaenna"
-  version "2.8.9"
+  version "2.9.0"
   license "MIT"
 
   depends_on "deno"
@@ -11,23 +11,23 @@ class Phaenna < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/abdullah-binmadhi/Phaenna/releases/download/v2.8.9/phaenna-macos-aarch64"
-      sha256 "ae2734bf4c49248a174ac6bd3b60962e95faca4461ec597a8966d6f5c410cfdd"
+      url "https://github.com/abdullah-binmadhi/Phaenna/releases/download/v2.9.0/phaenna-macos-aarch64"
+      sha256 "8fa1b031bea235d01c21c87ec32333f0309bbab594ec1b3aa3bc7a2626060933"
     end
     on_intel do
-      url "https://github.com/abdullah-binmadhi/Phaenna/releases/download/v2.8.9/phaenna-macos-x86_64"
-      sha256 "df00036ee7e8f0626f8083dceb36f550e33fb0ab888d4fea511408008d0c637e"
+      url "https://github.com/abdullah-binmadhi/Phaenna/releases/download/v2.9.0/phaenna-macos-x86_64"
+      sha256 "5af947a13b965732a0ea475b727c5df7a0eb92873f47b59fb0618a1fb8658f12"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/abdullah-binmadhi/Phaenna/releases/download/v2.8.9/phaenna-linux-aarch64"
-      sha256 "a8fd84947f977f090581a14e32a8cdcff94a29ca4acae2e94bac9a8b50d56d54"
+      url "https://github.com/abdullah-binmadhi/Phaenna/releases/download/v2.9.0/phaenna-linux-aarch64"
+      sha256 "2e47f38ba0dae36b756522646ec96ea7ec5ba07b7db4783b57c86311fbcb06bd"
     end
     on_intel do
-      url "https://github.com/abdullah-binmadhi/Phaenna/releases/download/v2.8.9/phaenna-linux-x86_64"
-      sha256 "d4a1449d5926b5419f070dced0ab74ae79dd96df3dd6691a2e56f19292b8f726"
+      url "https://github.com/abdullah-binmadhi/Phaenna/releases/download/v2.9.0/phaenna-linux-x86_64"
+      sha256 "7d768eedd178de5a1e342fd08f016b62b470cddf628b2a3a58dcdc51297c0916"
     end
   end
 
